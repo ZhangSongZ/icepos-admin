@@ -1,0 +1,93 @@
+
+2026-04-15 15:09:14
+SHOP:FS004--URL--getposstatus--httpQuery:%2Fapi%2Fapi%2FGetposstatus=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:16
+2026-04-15 15:09:16
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=8a5d5c4deda9ee9df485ea82407fdd29&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:09:18
+2026-04-15 15:09:18
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=8a5d5c4deda9ee9df485ea82407fdd29&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:09:18
+2026-04-15 15:09:18
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=8a5d5c4deda9ee9df485ea82407fdd29
+2026-04-15 15:09:24
+2026-04-15 15:09:24
+SHOP:FS004--URL--getbrninfo--httpQuery:%2Fapi%2Fapi%2FGetbrninfo=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:25
+2026-04-15 15:09:25
+SHOP:FS004--URL--getitemcls--httpQuery:%2Fapi%2Fapi%2FGetitemcls=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:26
+2026-04-15 15:09:26
+SHOP:FS004--URL--getitemsdata--httpQuery:%2Fapi%2Fapi%2FGetItemsData=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:28
+2026-04-15 15:09:28
+SHOP:FS004--URL--getbarcode--httpQuery:%2Fapi%2Fapi%2FGetbarcode=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:28
+2026-04-15 15:09:28
+SHOP:FS004--URL--getbraprc--httpQuery:%2Fapi%2Fapi%2FGetbraprc=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&last_time=2025%2F1%2F24+%E6%98%9F%E6%9C%9F%E4%BA%94+22%3A43%3A55&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:29
+2026-04-15 15:09:29
+SHOP:FS004--URL--getbrastock--httpQuery:%2Fapi%2Fapi%2FGetbrastock=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&last_time=2025%2F1%2F24+%E6%98%9F%E6%9C%9F%E4%BA%94+22%3A43%3A55&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:30
+2026-04-15 15:09:30
+SHOP:FS004--URL--getbasecode--httpQuery:%2Fapi%2Fapi%2FGetbasecode=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:30
+2026-04-15 15:09:30
+SHOP:FS004--URL--getbase--httpQuery:%2Fapi%2Fapi%2FGetbase=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:31
+2026-04-15 15:09:31
+SHOP:FS004--URL--getoper--httpQuery:%2Fapi%2Fapi%2FGetoper=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:32
+2026-04-15 15:09:32
+SHOP:FS004--URL--getpayinfo--httpQuery:%2Fapi%2Fapi%2FGetpayinfo=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:33
+2026-04-15 15:09:33
+SHOP:FS004--URL--getkey--httpQuery:%2Fapi%2Fapi%2FGetkey=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:34
+2026-04-15 15:09:34
+SHOP:FS004--URL--getprule--httpQuery:%2Fapi%2Fapi%2FGetprule=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:35
+2026-04-15 15:09:35
+SHOP:FS004--URL--getcomb--httpQuery:%2Fapi%2Fapi%2FGetcomb=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&rid=-1&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:36
+2026-04-15 15:09:36
+SHOP:FS004--URL--getsup--httpQuery:%2Fapi%2Fapi%2FGetsup=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS004
+2026-04-15 15:09:37
+2026-04-15 15:09:37
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=8a5d5c4deda9ee9df485ea82407fdd29&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:09:37
+2026-04-15 15:09:37
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=8a5d5c4deda9ee9df485ea82407fdd29
+2026-04-15 15:09:49
+2026-04-15 15:09:49
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=34f67622c05d69cbd23cd64689ff9c47&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:09:49
+2026-04-15 15:09:49
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=34f67622c05d69cbd23cd64689ff9c47
+2026-04-15 15:47:26
+2026-04-15 15:47:26
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=8a5d5c4deda9ee9df485ea82407fdd29&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:47:26
+2026-04-15 15:47:26
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=8a5d5c4deda9ee9df485ea82407fdd29
+2026-04-15 15:47:31
+2026-04-15 15:47:31
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=8a5d5c4deda9ee9df485ea82407fdd29&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:47:31
+2026-04-15 15:47:31
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=8a5d5c4deda9ee9df485ea82407fdd29
+2026-04-15 15:47:38
+2026-04-15 15:47:38
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=34f67622c05d69cbd23cd64689ff9c47&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:47:38
+2026-04-15 15:47:38
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=34f67622c05d69cbd23cd64689ff9c47
+2026-04-15 15:54:55
+2026-04-15 15:54:55
+SHOP:FS004--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=1001&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=1c2cf052f9ca9e702616c40feff5cba6&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=MD0004&posid=FS004
+2026-04-15 15:54:55
+2026-04-15 15:54:55
+SHOP:FS004--URL--getadurl--httpQuery:%2Fapi%2Fapi%2FGetadurl=&username=1001&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=MD0004&posid=FS004&key=1c2cf052f9ca9e702616c40feff5cba6
+2026-04-15 15:57:31
+2026-04-15 15:57:31
+SHOP:FS004--URL--addscore--httpQuery:%2Fapi%2Fmember%2Faddscore=&username=1001&password=b8c37e33defde51cf91e1e03e51657da&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&else=%E9%97%A8%E5%BA%97%E6%B6%88%E8%B4%B9%3AMD0004FS004260415000001&payflow=%5B%0D%0A++%7B%0D%0A++++%22flow_id%22%3A+1.0%2C%0D%0A++++%22flow_no%22%3A+null%2C%0D%0A++++%22pay_way%22%3A+%22RMB%22%2C%0D%0A++++%22sale_amount%22%3A+29.00%2C%0D%0A++++%22pay_amount%22%3A+29.00%2C%0D%0A++++%22oper_id%22%3A+%221001%22%2C%0D%0A++++%22oper_date%22%3A+%222026-04-15T15%3A57%3A30%22%2C%0D%0A++++%22coin_type%22%3A+%22RMB%22%2C%0D%0A++++%22pay_name%22%3A+%22%E4%BA%BA%E6%B0%91%E5%B8%81%E4%BB%98%E6%AC%BE%22%2C%0D%0A++++%22card_no%22%3A+%22%22%2C%0D%0A++++%22coin_rate%22%3A+1.0%2C%0D%0A++++%22convert_amt%22%3A+29.00%2C%0D%0A++++%22memo%22%3A+%22%22%2C%0D%0A++++%22voucher_no%22%3A+null%2C%0D%0A++++%22branch_no%22%3A+%22MD0004%22%2C%0D%0A++++%22pos_id%22%3A+%22FS004%22%2C%0D%0A++++%22sale_way%22%3A+%22A%22%2C%0D%0A++++%22vip_no%22%3A+%221002%22%2C%0D%0A++++%22pflow_id%22%3A+%22%22%0D%0A++%7D%0D%0A%5D&mem_no=1002&score=29.00&ordername=MD0004FS004260415000001&branch_no=MD0004&key=1c2cf052f9ca9e702616c40feff5cba6&posid=FS004

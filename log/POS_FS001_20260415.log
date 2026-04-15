@@ -1,0 +1,6 @@
+
+2026-04-15 15:05:33
+SHOP:FS001--URL--getposstatus--httpQuery:%2Fapi%2Fapi%2FGetposstatus=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&branch_no=004&key=8a5d5c4deda9ee9df485ea82407fdd29&posid=FS001
+2026-04-15 15:05:34
+2026-04-15 15:05:34
+SHOP:FS001--URL--validpos--httpQuery:%2Fapi%2Fapi%2FValidpos=&username=&password=&client_id=POS&access_token=c2e3c130b7040fbe18e7f9b319844b42558aeb34&key=8a5d5c4deda9ee9df485ea82407fdd29&hostname=WIN-A4GS2M5MB08&hostmac=8C%3A82%3AB9%3A96%3A25%3A14&hostdisk=BR++256G&branch_no=004&posid=FS001
