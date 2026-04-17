@@ -10,7 +10,7 @@ class Connector extends Super {
    //缓存文件夹
 
 
-   private $cache_path;
+   private $cache_path11;
    
    //构造函数
    public function __construct(){
