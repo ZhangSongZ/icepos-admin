@@ -8,6 +8,8 @@ class Connector extends Super {
    //接口访问的token
    private $token;
    //缓存文件夹
+
+
    private $cache_path;
    
    //构造函数
