@@ -4,7 +4,7 @@ namespace app\admin\controller;
 class Connector extends Super {
 
    //接口服务器地址
-   private $http_server;
+   private $http_server11;
    //接口访问的token
    private $token;
    //缓存文件夹
